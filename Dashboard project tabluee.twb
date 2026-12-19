@@ -1,0 +1,2566 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='8cad305f39994b31bc8392804065eb61fe98660935827497037f0af96f95ac52' _.fcp.WorkbookFingerprinting.true...creator-author-id='8cad305f39994b31bc8392804065eb61fe98660935827497037f0af96f95ac52' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='293d5684b11354a5ecd29fbcc05e27aa34af042795efd572ebbb9ca3676b8622' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='293d5684b11354a5ecd29fbcc05e27aa34af042795efd572ebbb9ca3676b8622' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IndividualControlFormatting />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+    <color-palette custom='true' name='white' type='regular'>
+      <color>#ffffff</color>
+    </color-palette>
+  </preferences>
+  <datasources>
+    <datasource caption='Food_Delivery_Times' inline='true' name='federated.174a5j40ydppgu1f8hvp91nb675n' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Food_Delivery_Times' name='textscan.1u72h380itltjy14nn4pm19z24y3'>
+            <connection class='textscan' directory='C:/Users/adith/Downloads/tabluea/archive (2)' filename='Food_Delivery_Times.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1u72h380itltjy14nn4pm19z24y3' name='Food_Delivery_Times.csv' table='[Food_Delivery_Times#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='Order_ID' ordinal='0' />
+            <column datatype='real' name='Distance_km' ordinal='1' />
+            <column datatype='string' name='Weather' ordinal='2' />
+            <column datatype='string' name='Traffic_Level' ordinal='3' />
+            <column datatype='string' name='Time_of_Day' ordinal='4' />
+            <column datatype='string' name='Vehicle_Type' ordinal='5' />
+            <column datatype='integer' name='Preparation_Time_min' ordinal='6' />
+            <column datatype='real' name='Courier_Experience_yrs' ordinal='7' />
+            <column datatype='integer' name='Delivery_Time_min' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Order_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Order_ID]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Order_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Distance_km</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Distance_km]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Distance_km</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Weather</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Weather]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Weather</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Traffic_Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Traffic_Level]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Traffic_Level</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time_of_Day</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Time_of_Day]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Time_of_Day</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Vehicle_Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Vehicle_Type]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Vehicle_Type</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Preparation_Time_min</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Preparation_Time_min]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Preparation_Time_min</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Courier_Experience_yrs</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Courier_Experience_yrs]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Courier_Experience_yrs</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Delivery_Time_min</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Delivery_Time_min]</local-name>
+            <parent-name>[Food_Delivery_Times.csv]</parent-name>
+            <remote-alias>Delivery_Time_min</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Vehicle type icon' datatype='string' name='[Calculation_0144871830118400]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Vehicle_Type] = &quot;Bike&quot; THEN &quot;🚲 Bike&quot;&#13;&#10;ELSEIF [Vehicle_Type] = &quot;Car&quot; THEN &quot;🚗 Car&quot;&#13;&#10;ELSEIF [Vehicle_Type] = &quot;Scooter&quot; THEN &quot;🛵 Scooter&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Traffic' datatype='string' name='[Calculation_0144871832969217]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF ISNULL([Traffic_Level]) THEN &quot;Unknown&quot;&#13;&#10;ELSE [Traffic_Level]&#13;&#10;END' />
+      </column>
+      <column caption='Courier Experience yrs' datatype='real' name='[Courier_Experience_yrs]' role='measure' type='quantitative' />
+      <column aggregation='None' caption='Delivery Time min (bin)' datatype='integer' name='[Delivery Time min (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='-1' formula='[Delivery_Time_min]' peg='0' size='8.7' />
+      </column>
+      <column caption='Delivery Time min' datatype='integer' name='[Delivery_Time_min]' role='measure' type='quantitative' />
+      <column caption='Distance km' datatype='real' name='[Distance_km]' role='measure' type='quantitative' />
+      <column caption='Order ID' datatype='integer' name='[Order_ID]' role='dimension' type='ordinal' />
+      <column caption='Preparation Time min' datatype='integer' name='[Preparation_Time_min]' role='measure' type='quantitative' />
+      <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;Afternoon&quot;' value='☀️ Afternoon' />
+          <alias key='&quot;Evening&quot;' value='🌇 Evening' />
+          <alias key='&quot;Morning&quot;' value='🌅 Morning' />
+          <alias key='&quot;Night&quot;' value='🌙 Night' />
+        </aliases>
+      </column>
+      <column caption='Traffic Level' datatype='string' name='[Traffic_Level]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;High&quot;' value='🔴 High' />
+          <alias key='&quot;Low&quot;' value='🟢 Low' />
+          <alias key='&quot;Medium&quot;' value='🟡 Medium' />
+        </aliases>
+      </column>
+      <column caption='Vehicle Type' datatype='string' name='[Vehicle_Type]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;Bike&quot;' value='🚲 Bike' />
+          <alias key='&quot;Car&quot;' value='🚗 Car' />
+          <alias key='&quot;Scooter&quot;' value='🛵 Scooter' />
+        </aliases>
+      </column>
+      <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+      <column caption='Food_Delivery_Times.csv' datatype='table' name='[__tableau_internal_object_id__].[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]' role='measure' type='quantitative' />
+      <column-instance column='[Time_of_Day]' derivation='Min' name='[min:Time_of_Day:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Traffic_Level]' derivation='None' name='[none:Traffic_Level:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Vehicle_Type]' derivation='None' name='[none:Vehicle_Type:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='false' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/hp/AppData/Local/Temp/TableauTemp/#TableauTemp_0ro67010nyqx6c17xg5bv1vvmtjb.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/12/2026 06:25:08 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Order_ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Order_ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order_ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Distance_km</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Distance_km]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Distance_km</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>785</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Weather</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Weather]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Weather</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Traffic_Level</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Traffic_Level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Traffic_Level</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Time_of_Day</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Time_of_Day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time_of_Day</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Vehicle_Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Vehicle_Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Vehicle_Type</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Preparation_Time_min</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Preparation_Time_min]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Preparation_Time_min</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>25</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Courier_Experience_yrs</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Courier_Experience_yrs]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Courier_Experience_yrs</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Delivery_Time_min</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Delivery_Time_min]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Delivery_Time_min</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Food_Delivery_Times.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>108</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Traffic_Level:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Medium&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Low&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;High&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Weather:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Snowy&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Rainy&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Foggy&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Windy&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Clear&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Vehicle_Type:nk]&#10;[:Measure Names]' palette='white' type='palette'>
+            <map to='#4e79a7'>
+              <multibucket>
+                <bucket>&quot;Bike&quot;</bucket>
+                <bucket>&quot;[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160784385:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#55aaff'>
+              <multibucket>
+                <bucket>&quot;Car&quot;</bucket>
+                <bucket>&quot;[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160784385:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#55ffff'>
+              <multibucket>
+                <bucket>&quot;Scooter&quot;</bucket>
+                <bucket>&quot;[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160784385:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#ffffff'>
+              <multibucket>
+                <bucket>&quot;Bike&quot;</bucket>
+                <bucket>&quot;[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#ffffff'>
+              <multibucket>
+                <bucket>&quot;Car&quot;</bucket>
+                <bucket>&quot;[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+            <map to='#ffffff'>
+              <multibucket>
+                <bucket>&quot;Scooter&quot;</bucket>
+                <bucket>&quot;[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk]&quot;</bucket>
+              </multibucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Vehicle_Type:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Bike&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Scooter&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Car&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Time_of_Day:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Night&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Evening&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Morning&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Afternoon&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[min:Time_of_Day:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Night&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;Evening&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Morning&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Afternoon&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Food_Delivery_Times.csv' id='Food_Delivery_Times.csv_1B0F6F425FA64232B59AEAAB3E958A33'>
+            <properties context=''>
+              <relation connection='textscan.1u72h380itltjy14nn4pm19z24y3' name='Food_Delivery_Times.csv' table='[Food_Delivery_Times#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Order_ID' ordinal='0' />
+                  <column datatype='real' name='Distance_km' ordinal='1' />
+                  <column datatype='string' name='Weather' ordinal='2' />
+                  <column datatype='string' name='Traffic_Level' ordinal='3' />
+                  <column datatype='string' name='Time_of_Day' ordinal='4' />
+                  <column datatype='string' name='Vehicle_Type' ordinal='5' />
+                  <column datatype='integer' name='Preparation_Time_min' ordinal='6' />
+                  <column datatype='real' name='Courier_Experience_yrs' ordinal='7' />
+                  <column datatype='integer' name='Delivery_Time_min' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.174a5j40ydppgu1f8hvp91nb675n'>
+      <datasources>
+        <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+      </datasources>
+      <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+        <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+        <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:Weather:nk]' member='&quot;Clear&quot;' />
+          <groupfilter function='member' level='[none:Weather:nk]' member='&quot;Foggy&quot;' />
+          <groupfilter function='member' level='[none:Weather:nk]' member='&quot;Rainy&quot;' />
+          <groupfilter function='member' level='[none:Weather:nk]' member='&quot;Snowy&quot;' />
+          <groupfilter function='member' level='[none:Weather:nk]' member='&quot;Windy&quot;' />
+        </groupfilter>
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions>
+    <action caption='Highlight 1 (generated)' name='[Action1_6B6B88EE73F14BAEACA37EA78BE8221C]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='Vehicle Type Distribution' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Measure Names' />
+        <param name='target' value='Vehicle Type Distribution' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name=' Delivery Time Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column aggregation='None' caption='Delivery Time min (bin)' datatype='integer' name='[Delivery Time min (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='-1' formula='[Delivery_Time_min]' peg='0' size='8.7' />
+            </column>
+            <column caption='Delivery Time min' datatype='integer' name='[Delivery_Time_min]' role='measure' type='quantitative' />
+            <column caption='Order ID' datatype='integer' name='[Order_ID]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Order_ID]' derivation='Count' name='[cnt:Order_ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Delivery Time min (bin)]' derivation='None' name='[none:Delivery Time min (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f28e2b' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.174a5j40ydppgu1f8hvp91nb675n].[cnt:Order_ID:qk]</rows>
+        <cols>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Delivery Time min (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[Delivery Time min (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{B68C98FA-A3C5-4E8C-B45C-623F606FF527}' />
+    </worksheet>
+    <worksheet name='Average Delivery Time by Time of Day'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>Average Delivery Time by Time of Day</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Delivery Time min' datatype='integer' name='[Delivery_Time_min]' role='measure' type='quantitative' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Afternoon&quot;' value='☀️ Afternoon' />
+                <alias key='&quot;Evening&quot;' value='🌇 Evening' />
+                <alias key='&quot;Morning&quot;' value='🌅 Morning' />
+                <alias key='&quot;Night&quot;' value='🌙 Night' />
+              </aliases>
+            </column>
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Delivery_Time_min]' derivation='Avg' name='[avg:Delivery_Time_min:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Time_of_Day]' derivation='Min' name='[min:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Time_of_Day:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Time_of_Day:nk]' />
+              <groupfilter function='member' level='[none:Time_of_Day:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Time_of_Day:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Time_of_Day:nk]' value='41' />
+            <format attr='height' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[min:Time_of_Day:nk]' value='41' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='tick-color' scope='rows' value='#00000000' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='tick-color' scope='cols' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='background-color' value='#bfff95' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Time_of_Day:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]</rows>
+        <cols>[federated.174a5j40ydppgu1f8hvp91nb675n].[min:Time_of_Day:nk]</cols>
+      </table>
+      <simple-id uuid='{0EF0C067-BF98-4B13-A222-106DC240766A}' />
+    </worksheet>
+    <worksheet name='Avg Distance'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='18'>📍 Avg Distance</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Distance km' datatype='real' name='[Distance_km]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Distance_km]' derivation='Avg' name='[avg:Distance_km:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='16' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Distance_km:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='18'>&lt;</run>
+                <run bold='true' fontsize='18'>[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Distance_km:qk]</run>
+                <run bold='true' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{541B650C-CD7F-4BCF-8624-F4BFBD0ED537}' />
+    </worksheet>
+    <worksheet name='Avg. Delivery Time'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>⏱️ Avg. Delivery Time</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Delivery Time min' datatype='integer' name='[Delivery_Time_min]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Delivery_Time_min]' derivation='Avg' name='[avg:Delivery_Time_min:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='104' />
+            <format attr='font-size' value='16' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-color' value='#bfff95' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-color' value='#bfff95' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-size' value='16' />
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='font-size' value='16' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='18'>&lt;</run>
+                <run bold='true' fontsize='18'>[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]</run>
+                <run bold='true' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{3F362619-CC80-41FA-9DAE-286AA7EDD921}' />
+    </worksheet>
+    <worksheet name='Delivery Time By Traffic Level'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Traffic' datatype='string' name='[Calculation_0144871832969217]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF ISNULL([Traffic_Level]) THEN &quot;Unknown&quot;&#13;&#10;ELSE [Traffic_Level]&#13;&#10;END' />
+            </column>
+            <column caption='Delivery Time min' datatype='integer' name='[Delivery_Time_min]' role='measure' type='quantitative' />
+            <column caption='Traffic Level' datatype='string' name='[Traffic_Level]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;High&quot;' value='🔴 High' />
+                <alias key='&quot;Low&quot;' value='🟢 Low' />
+                <alias key='&quot;Medium&quot;' value='🟡 Medium' />
+              </aliases>
+            </column>
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Delivery_Time_min]' derivation='Avg' name='[avg:Delivery_Time_min:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0144871832969217]' derivation='None' name='[none:Calculation_0144871832969217:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Traffic_Level]' derivation='None' name='[none:Traffic_Level:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Calculation_0144871832969217:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Calculation_0144871832969217:nk]' member='&quot;High&quot;' />
+              <groupfilter function='member' level='[none:Calculation_0144871832969217:nk]' member='&quot;Low&quot;' />
+              <groupfilter function='member' level='[none:Calculation_0144871832969217:nk]' member='&quot;Medium&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Traffic_Level:nk]' member='&quot;High&quot;' />
+              <groupfilter function='member' level='[none:Traffic_Level:nk]' member='&quot;Low&quot;' />
+              <groupfilter function='member' level='[none:Traffic_Level:nk]' member='&quot;Medium&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Calculation_0144871832969217:nk]</column>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='tick-color' scope='rows' value='#00000000' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='tick-color' scope='cols' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-width' value='0' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='font-weight' value='bold' />
+            <format attr='background-color' value='#ffffff' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='10' />
+            <format attr='font-family' value='Tableau Regular' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]</rows>
+        <cols>[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]</cols>
+      </table>
+      <simple-id uuid='{9399290B-C851-4A6D-B22F-400A8437FF17}' />
+    </worksheet>
+    <worksheet name='Delivery Time by Weather'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Delivery Time min' datatype='integer' name='[Delivery_Time_min]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Delivery_Time_min]' derivation='Avg' name='[avg:Delivery_Time_min:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='tick-color' scope='cols' value='#00000000' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='tick-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.174a5j40ydppgu1f8hvp91nb675n].[avg:Delivery_Time_min:qk]</rows>
+        <cols>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</cols>
+      </table>
+      <simple-id uuid='{6E5893EA-03A8-4415-A9B3-2F5D5215B026}' />
+    </worksheet>
+    <worksheet name='Total Orders'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>📦 Total Orders</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Order ID' datatype='integer' name='[Order_ID]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Order_ID]' derivation='Count' name='[cnt:Order_ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='15' />
+            <format attr='text-align' value='center' />
+            <format attr='border-color' value='#bfff95' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-color' scope='rows' value='#bfff95' />
+            <format attr='border-style' scope='rows' value='solid' />
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' scope='rows' value='#bfff95' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-color' value='#bfff95' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-size' value='18' />
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <format attr='font-weight' value='normal' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.174a5j40ydppgu1f8hvp91nb675n].[cnt:Order_ID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4A1BD606-9907-4CCA-8C06-B94F264D57B0}' />
+    </worksheet>
+    <worksheet name='Vehicle Type Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+          </datasources>
+          <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+            <column caption='Vehicle type icon' datatype='string' name='[Calculation_0144871830118400]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Vehicle_Type] = &quot;Bike&quot; THEN &quot;🚲 Bike&quot;&#13;&#10;ELSEIF [Vehicle_Type] = &quot;Car&quot; THEN &quot;🚗 Car&quot;&#13;&#10;ELSEIF [Vehicle_Type] = &quot;Scooter&quot; THEN &quot;🛵 Scooter&quot;&#13;&#10;END' />
+            </column>
+            <column caption='MIN(1)' datatype='integer' name='[Calculation_0239424160784385]' role='measure' type='quantitative' user:unnamed='Vehicle Type Distribution'>
+              <calculation class='tableau' formula='MIN(1)' />
+            </column>
+            <column caption='MIN(1)' datatype='integer' name='[Calculation_0239424160882691]' role='measure' type='quantitative' user:unnamed='Vehicle Type Distribution'>
+              <calculation class='tableau' formula='MIN(1)' />
+            </column>
+            <column caption='Order ID' datatype='integer' name='[Order_ID]' role='dimension' type='ordinal' />
+            <column caption='Vehicle Type' datatype='string' name='[Vehicle_Type]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;Bike&quot;' value='🚲 Bike' />
+                <alias key='&quot;Car&quot;' value='🚗 Car' />
+                <alias key='&quot;Scooter&quot;' value='🛵 Scooter' />
+              </aliases>
+            </column>
+            <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+            <column-instance column='[Order_ID]' derivation='Count' name='[cnt:Order_ID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0144871830118400]' derivation='None' name='[none:Calculation_0144871830118400:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Vehicle_Type]' derivation='None' name='[none:Vehicle_Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Order_ID]' derivation='Count' name='[pcto:cnt:Order_ID:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[Calculation_0239424160784385]' derivation='User' name='[usr:Calculation_0239424160784385:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0239424160882691]' derivation='User' name='[usr:Calculation_0239424160882691:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='width' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160784385:qk]' value='52' />
+            <format attr='width' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk]' value='52' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[pcto:cnt:Order_ID:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='background-color' value='#ffffff' />
+            <format attr='background-color' field='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' value='#ffffff' />
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160784385:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' />
+              <wedge-size column='[federated.174a5j40ydppgu1f8hvp91nb675n].[cnt:Order_ID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='3.5248618125915527' />
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' />
+              <color column='[federated.174a5j40ydppgu1f8hvp91nb675n].[:Measure Names]' />
+              <text column='[federated.174a5j40ydppgu1f8hvp91nb675n].[pcto:cnt:Order_ID:qk]' />
+              <text column='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Calculation_0144871830118400:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>Æ&#10;</run>
+                <run fontsize='10'><![CDATA[<[federated.174a5j40ydppgu1f8hvp91nb675n].[pcto:cnt:Order_ID:qk]>]]></run>
+                <run fontsize='10'>Æ&#10;</run>
+                <run fontsize='10'><![CDATA[<[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Calculation_0144871830118400:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='auto' />
+                <format attr='font-size' value='12' />
+                <format attr='font-weight' value='bold' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='size' value='2' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160784385:qk] + [federated.174a5j40ydppgu1f8hvp91nb675n].[usr:Calculation_0239424160882691:qk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{C9B419BC-1CCD-4B5C-8C81-AEEB7067FE50}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#ffb710' />
+        </style-rule>
+        <style-rule element='dash-text'>
+          <format attr='text-align' id='dash-text_15' value='center' />
+        </style-rule>
+      </style>
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Food_Delivery_Times' name='federated.174a5j40ydppgu1f8hvp91nb675n' />
+      </datasources>
+      <datasource-dependencies datasource='federated.174a5j40ydppgu1f8hvp91nb675n'>
+        <column caption='Traffic Level' datatype='string' name='[Traffic_Level]' role='dimension' type='nominal'>
+          <aliases>
+            <alias key='&quot;High&quot;' value='🔴 High' />
+            <alias key='&quot;Low&quot;' value='🟢 Low' />
+            <alias key='&quot;Medium&quot;' value='🟡 Medium' />
+          </aliases>
+        </column>
+        <column caption='Vehicle Type' datatype='string' name='[Vehicle_Type]' role='dimension' type='nominal'>
+          <aliases>
+            <alias key='&quot;Bike&quot;' value='🚲 Bike' />
+            <alias key='&quot;Car&quot;' value='🚗 Car' />
+            <alias key='&quot;Scooter&quot;' value='🛵 Scooter' />
+          </aliases>
+        </column>
+        <column datatype='string' name='[Weather]' role='dimension' type='nominal' />
+        <column-instance column='[Traffic_Level]' derivation='None' name='[none:Traffic_Level:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Vehicle_Type]' derivation='None' name='[none:Vehicle_Type:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Weather]' derivation='None' name='[none:Weather:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='11281' id='4' name='Avg. Delivery Time' w='17926' x='61151' y='10458'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='11046' id='5' name='Avg Distance' w='19604' x='79317' y='10458'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='32432' id='6' name='Delivery Time By Traffic Level' w='31535' x='12470' y='10341'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='54994' id='7' name='Delivery Time by Weather' w='31355' x='12530' y='43478'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='46651' id='9' name='Vehicle Type Distribution' w='24820' x='74101' y='22209'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='29025' id='10' name='Average Delivery Time by Time of Day' w='54916' x='44125' y='69448'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='46533' id='11' name=' Delivery Time Distribution' w='29436' x='44305' y='22327'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='32902' id='12' name='Delivery Time By Traffic Level' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]' type-v2='filter' values='database' w='11391' x='839' y='10341'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+        <zone h='26087' id='13' name='Delivery Time By Traffic Level' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]' show-exclude='false' type-v2='filter' values='database' w='11511' x='719' y='43713'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#16b36a' />
+          </zone-style>
+        </zone>
+        <zone h='28085' id='14' name='Vehicle Type Distribution' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' type-v2='filter' values='database' w='11513' x='653' y='70153' />
+        <zone forceUpdate='true' h='8343' id='15' type-v2='text' w='98042' x='831' y='1528'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='20'>🛵 </run>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='20'>Food Delivery Analysis Dashboard</run>
+          </formatted-text>
+          <zone-style>
+            <format attr='border-color' value='#ffffff' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#f5f5f5' />
+          </zone-style>
+        </zone>
+        <zone h='11398' id='16' name='Total Orders' w='16607' x='44245' y='10458'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#ffffff' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1900' minheight='1900' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='30' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98014' id='29' param='vert' type-v2='layout-flow' w='99002' x='499' y='993'>
+                <zone forceUpdate='true' h='8343' id='15' type-v2='text' w='98042' x='831' y='1528'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='20'>🛵 </run>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='20'>Food Delivery Analysis Dashboard</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#ffffff' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f5f5f5' />
+                  </zone-style>
+                </zone>
+                <zone h='32902' id='12' mode='checkdropdown' name='Delivery Time By Traffic Level' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]' type-v2='filter' values='database' w='11391' x='839' y='10341'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone h='26087' id='13' mode='checkdropdown' name='Delivery Time By Traffic Level' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]' show-exclude='false' type-v2='filter' values='database' w='11511' x='719' y='43713'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#16b36a' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='257' h='32432' id='6' is-fixed='true' name='Delivery Time By Traffic Level' w='31535' x='12470' y='10341'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='89' h='11398' id='16' is-fixed='true' name='Total Orders' w='16607' x='44245' y='10458'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='88' h='11281' id='4' is-fixed='true' name='Avg. Delivery Time' w='17926' x='61151' y='10458'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='86' h='11046' id='5' is-fixed='true' name='Avg Distance' w='19604' x='79317' y='10458'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone h='28085' id='14' mode='checkdropdown' name='Vehicle Type Distribution' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' type-v2='filter' values='database' w='11513' x='653' y='70153'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46651' id='9' is-fixed='true' name='Vehicle Type Distribution' w='24820' x='74101' y='22209'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46533' id='11' is-fixed='true' name=' Delivery Time Distribution' w='29436' x='44305' y='22327'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='54994' id='7' is-fixed='true' name='Delivery Time by Weather' w='31355' x='12530' y='43478'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='230' h='29025' id='10' is-fixed='true' name='Average Delivery Time by Time of Day' w='54916' x='44125' y='69448'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{182E0C1F-AB02-448E-A228-F05E42085C89}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='Total Orders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Order_ID:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1EF7C241-0A74-4C00-A5C2-FF3BB69B6091}' />
+    </window>
+    <window class='worksheet' name='Avg. Delivery Time'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{4E39EFA4-E8BB-417D-A77B-B50155329340}' />
+    </window>
+    <window class='worksheet' name='Avg Distance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{EF4ABF32-B7FA-4084-9125-233E08B4A0FB}' />
+    </window>
+    <window class='worksheet' name='Delivery Time By Traffic Level'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{2289D245-9C40-46B7-B4E4-B2310BB60717}' />
+    </window>
+    <window class='worksheet' name='Delivery Time by Weather'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Weather:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{524411E8-E9D0-4A97-9D73-F46B02D133D0}' />
+    </window>
+    <window class='worksheet' name='Vehicle Type Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Traffic_Level:nk]' type='filter' />
+            <card pane-specification-id='2' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]&#10;[federated.174a5j40ydppgu1f8hvp91nb675n].[:Measure Names]' type='color' />
+            <card pane-specification-id='1' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Vehicle_Type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{08B950DE-E469-4ED7-8772-1BFA6FA60B2C}' />
+    </window>
+    <window class='worksheet' name='Average Delivery Time by Time of Day'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.174a5j40ydppgu1f8hvp91nb675n].[none:Time_of_Day:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{FD84E712-7555-447C-8B8C-5F6A759B0224}' />
+    </window>
+    <window class='worksheet' name=' Delivery Time Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A212A1FB-A9D4-42E2-BC96-2BAB865D316B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name=' Delivery Time Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Average Delivery Time by Time of Day'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Avg Distance'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Avg. Delivery Time'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Delivery Time By Traffic Level'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Delivery Time by Weather'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Orders'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Vehicle Type Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='15' />
+      <simple-id uuid='{BAC8B99A-2DFC-4991-B9FA-3C1F4E432679}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name=' Delivery Time Distribution' width='192'>
+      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
+      +sB74f8B9xsB1JHOyR8AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Avg Distance' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAACI0lEQVR4nO3VMRWAMBQEwQT/KpFADx8ZKXZGwTX7bs/MLIi6Tg+AkwRAmgBIEwBpAiBN
+      AKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA
+      mgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJ
+      gDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBI
+      EwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQB
+      kCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBd3ysAwp577ZmZ0zvgFA9AmgBIEwBp
+      AiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA
+      0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBN
+      AKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA
+      mgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJ
+      gDQBkCYA0gRA2g+bRA1GvyYLlgAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Avg. Delivery Time' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAC5klEQVR4nO3XMS4sABSG0TtDqCQqS7EAiT2o1DZhGxKxC63QaCgkSoVKVCJRi8zMW8WL
+      xHfOCv7mS+5dbDabzUDU8rcHwG8SAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQ
+      JgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkC
+      IE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS
+      BECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0A
+      pAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQtv3bA+B/
+      e3h4mOvr69nZ2ZmDg4M5Ozubm5ubub+/FwB/3/Pz8xwfH8/h4eEsl8tZLBbz+Pg4JycnAuDv
+      e3t7m6+vr/n8/Jyjo6PZ3d2d9/f3ubu7m8Vms9n89kD4n76/v2e9Xs/Hx8ecn5/PxcXFbG9v
+      z2az8QTz9728vMxyuZz9/f2Zmfn5+ZnX19fZ2tpyAvH3PT09zdXV1axWqzk9PZ29vb25vb2d
+      y8tLJxAN6/V6ZmYWi8UsFouZmVmtVgKgzQ9AmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBp
+      AiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA
+      0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBN
+      AKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA
+      mgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA2j/1tFrI8nq+nQAA
+      AABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Delivery Time By Traffic Level' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Delivery Time by Weather' width='192'>
+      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
+      gq8+yfl/+zypFLjwYtcAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Total Orders' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACJElEQVR4nO3XQREAIQwEQTj/rvBFTgaP6VaQz9RW9szMgqjv9QHwkgBIEwBpAiBNAKQJ
+      gDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBI
+      EwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQB
+      kCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBp
+      AiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA
+      0gRAmgBIEwBpAiBNAKQJgDQBkHXOWXtm5vUh8IoFIE0ApAmArHuvH4A2C0CaAEgTAGkCIE0A
+      pAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECa
+      AEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmA
+      NAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgT
+      AGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQ
+      JgDSBECaAEgTAGk/t+QStU2a2aUAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
